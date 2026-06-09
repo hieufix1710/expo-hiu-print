@@ -1,0 +1,10 @@
+{
+  "name": "expo-hiu-print",
+  "version": "0.1.3",
+  "main": "index.ts",
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
