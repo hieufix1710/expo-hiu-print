@@ -1,6 +1,6 @@
 # expo-hiu-print
 
-Network thermal printer module for Expo — supports ESC/POS printers over TCP/IP on iOS and Android. Built for Waitee POS.
+Network thermal printer module for Expo — supports ESC/POS printers over TCP/IP on iOS and Android.
 
 ## Features
 
